@@ -34,6 +34,5 @@ This repository contains no university, contract, beneficiary, reviewer, facilit
 
 ## Author | المؤلفة
 
-**Ohoud Yahya AlGhamdi | عهود يحيى الغامدي**  
-Project Developer · Data Analyst · Information Management Specialist
-
+**Ohoud Y. Abdullah AlGhamdi | عهود يحيى عبدالله الغامدي**  
+Data Analyst · Business Intelligence and KPI Specialist
