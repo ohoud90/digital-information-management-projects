@@ -1,8 +1,8 @@
 # Digital Information Management Projects
 
-An anonymized bilingual portfolio by **Ohoud Yahya AlGhamdi** demonstrating applied information management, digital archiving, data analysis, and reporting workflows.
+An anonymized bilingual portfolio by **Ohoud Y. Abdullah AlGhamdi** demonstrating applied information management, digital archiving, data analysis, and reporting workflows.
 
-محفظة مشاريع ثنائية اللغة من إعداد **عهود يحيى الغامدي**، تعرض تطبيقات عملية في إدارة المعلومات والأرشفة الرقمية وتحليل البيانات وإعداد التقارير، باستخدام بيانات اصطناعية لا تمثل أي جهة أو شخص حقيقي.
+محفظة مشاريع ثنائية اللغة من إعداد **عهود يحيى عبدالله الغامدي**، تعرض تطبيقات عملية في إدارة المعلومات والأرشفة الرقمية وتحليل البيانات وإعداد التقارير، باستخدام بيانات اصطناعية لا تمثل أي جهة أو شخص حقيقي.
 
 ## Case Studies | دراسات الحالة
 
